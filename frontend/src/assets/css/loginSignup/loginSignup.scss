@@ -1,0 +1,69 @@
+#login-container,
+#signup-container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('../../images/login-bg.webp') no-repeat center center;
+    background-size: cover;
+
+    #login-card,
+    #signup-card {
+        width: 100%;
+        max-width: 420px;
+        background-color: rgba(255, 255, 255, 0.7);
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(10px);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 1.5em;
+        border-radius: 1.5em;
+        margin: 1em;
+
+        #logo img {
+            width: 5em;
+            height: 5em;
+            margin-bottom: 0.8em;
+        }
+
+        .custom-heading {
+            color: rgb(var(--color-primary));
+            margin-bottom: 1em;
+            text-align: center;
+            font-size: 2em;
+        }
+
+        form#login-form,
+        form#signup-form {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+
+            input,
+            button,
+            select {
+                width: calc(100% - 2.5em);
+                margin-bottom: 1em;
+            }
+
+            a#forgot-password {
+                color: rgb(var(--color-primary));
+                margin-bottom: 1.2em;
+            }
+
+            p {
+                color: #111;
+
+                a#signup-navigation,
+                a#login-navigation {
+                    color: rgb(var(--color-primary));
+                    font-weight: 600;
+                }
+            }
+        }
+    }
+}

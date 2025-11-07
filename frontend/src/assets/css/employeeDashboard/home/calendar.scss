@@ -1,0 +1,84 @@
+.calendar {
+    width: calc(75% - (1em / 1) + (1em / 2));
+
+    .top-options {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 1.5em;
+
+        img {
+            cursor: pointer;
+            height: 1.5em;
+        }
+
+        p {
+            font-size: 1.15em;
+            font-weight: 600;
+        }
+
+        img:last-child {
+            transform: rotate(180deg);
+        }
+    }
+
+    .days {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        background-color: rgba(255, 255, 255, 0.1);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 1em;
+        margin-bottom: 0.5em;
+        padding: 0.8em 0;
+        font-weight: bold;
+        text-align: center;
+
+        >div:not(:last-child) {
+            border-right: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    }
+
+    .dates {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 5px;
+        text-align: center;
+
+        .date {
+            cursor: pointer;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 10px;
+            border-radius: 10px;
+            transition: 0.2s;
+        }
+
+        .date:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .today {
+            background: rgba(255, 255, 255, 0.4);
+            color: #000;
+            font-weight: bold;
+        }
+
+        .faded {
+            color: rgba(255, 255, 255, 0.1);
+        }
+    }
+}
+
+/* XS */
+@media (max-width: 575px) {
+    .calendar {
+        width: calc(100%);
+        font-size: 0.9em;
+
+        .dates {
+            gap: 0;
+
+            .date {
+                padding: 10px 0;
+            }
+        }
+    }
+}

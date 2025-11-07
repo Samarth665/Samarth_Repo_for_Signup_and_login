@@ -1,0 +1,180 @@
+.greetings {
+    margin-bottom: 2em;
+
+    h1 {
+        text-align: center;
+    }
+
+    h4 {
+        color: #a5a5a5;
+        font-weight: 500;
+        text-align: center;
+    }
+}
+
+.quick-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    margin-bottom: 4em;
+
+    .action-card {
+        height: 15em;
+        width: calc(25% - (1em / 1) + (1em / 4));
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 2em;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+        padding: 0.5em;
+        overflow-y: auto;
+        scrollbar-width: none;
+        transition: all 0.15s ease;
+
+        .card-header {
+            border-bottom: 2px solid rgb(var(--color-primary));
+            margin: 0 1.5em;
+            padding: 0.35em 0;
+
+            p {
+                text-align: center;
+                font-size: 1.2em;
+                font-weight: 600;
+                letter-spacing: 1px;
+            }
+        }
+
+        .card-body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 0.5em 1em;
+
+            .input-field {
+                width: 100%;
+                display: flex;
+                gap: 1em;
+                margin-bottom: 0.5em;
+
+                span {
+                    width: calc(50% - 0.5em);
+                }
+
+                input {
+                    width: calc(50% - 0.5em);
+                }
+            }
+
+            button {
+                width: calc(100% - 1em);
+                margin-top: 1.5em;
+                padding: 0.2em 1.2em;
+            }
+        }
+
+        &:hover {
+            transform: translateY(-0.2em);
+        }
+
+        &#quick-alerts {
+            .alert {
+                width: 100%;
+                border-bottom: 1px solid black;
+                margin-bottom: 0.5em;
+                padding-bottom: 0.5em;
+
+                p {
+                    width: 100%;
+                    font-size: 0.9em;
+                }
+
+                p.message {
+                    text-align: justify;
+                }
+
+                p.author {
+                    text-align: right;
+                }
+            }
+        }
+    }
+}
+
+.view-leaves-section {
+    h2 {
+        text-align: center;
+        margin-bottom: 1em;
+    }
+
+    .calendar-container {
+        display: flex;
+        gap: 1em;
+        flex-wrap: wrap;
+        background: rgba(255, 255, 255, 0.1);
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        border-radius: 2em;
+        backdrop-filter: blur(10px);
+        margin-bottom: 2em;
+        padding: 2em;
+        transition: all 0.15s ease;
+
+        .calendar-attributes {
+            width: calc(25% - (1em / 1) + (1em / 2));
+            display: flex;
+            gap: 1em;
+            flex-direction: column;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 1em;
+            margin-top: 3.2em;
+            padding: 1.5em;
+
+            .attr-item {
+                display: flex;
+                gap: 1em;
+                align-items: center;
+
+                .color {
+                    width: 20px;
+                    height: 20px;
+                    border-radius: 5px;
+                }
+            }
+        }
+
+        &:hover {
+            transform: translateY(-0.2em);
+        }
+    }
+}
+
+/* XS */
+@media (max-width: 575px) {
+    .greetings {
+        h1 {
+            margin-bottom: 0.2em;
+            font-size: 1.8em;
+        }
+
+        h4 {
+            font-size: 0.9em;
+        }
+    }
+
+    .quick-actions {
+        .action-card {
+            width: calc(1000% - (1em / 1) + (1em / 1));
+            height: auto;
+        }
+    }
+
+    .view-leaves-section {
+        .calendar-container {
+            padding: 1em;
+
+            .calendar-attributes {
+                width: calc(100%);
+                margin-top: 0;
+            }
+        }
+    }
+}

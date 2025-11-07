@@ -1,0 +1,114 @@
+:root {
+    --color-primary: 66, 130, 203;
+    --color-primary-dark: 21, 101, 192;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: calc(100vh - 10em);
+    color: beige;
+    background: linear-gradient(135deg, #0f2027, #203a43, rgb(66, 130, 203));
+    font-family: "poppins", sans-serif;
+    font-size: 0.9em;
+
+    .form-group-row {
+        display: flex;
+        gap: 1em;
+
+        .form-group {
+            width: calc(50% - 0.5em);
+        }
+    }
+
+    .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5em;
+    }
+
+    label {
+        font-size: 1em;
+    }
+
+    input,
+    select,
+    textarea {
+        background-color: #d9d9d9;
+        border: none;
+        border-radius: 0.8em;
+        outline: 0;
+        margin: 0;
+        padding: 0.8em;
+        font-family: inherit;
+        font-size: 1em;
+        box-sizing: border-box;
+
+        &::placeholder {
+            letter-spacing: 1px;
+        }
+    }
+
+    button {
+        cursor: pointer;
+        width: calc(100%);
+        border-radius: 0.8em;
+        margin: 0;
+        margin-bottom: 0.8em;
+        padding: 0.8em;
+        font-family: inherit;
+        font-size: 1em;
+        transition: all 0.15s ease-in-out;
+        box-sizing: border-box;
+    }
+
+    .button-primary {
+        color: #eff3ff !important;
+        background: rgb(var(--color-primary)) !important;
+        border: 1px solid rgb(var(--color-primary)) !important;
+
+        &:hover {
+            color: rgb(var(--color-primary)) !important;
+            background: transparent !important;
+        }
+    }
+
+    .button-success {
+        color: #eff3ff !important;
+        background-color: #7dc67d !important;
+        border: 1px solid #5cb85c !important;
+
+        &:hover {
+            color: #5cb85c !important;
+            background: transparent !important;
+        }
+    }
+
+    .button-danger {
+        color: #eff3ff !important;
+        background-color: #ff6961 !important;
+        border: 1px solid #c23b22 !important;
+
+        &:hover {
+            color: #c23b22 !important;
+            background: transparent !important;
+        }
+    }
+
+    .button-white {
+        color: rgb(var(--color-primary)) !important;
+        background: #d9d9d9 !important;
+        border: 1px solid #d9d9d9 !important;
+
+        &:hover {
+            color: #d9d9d9 !important;
+            background: transparent !important;
+        }
+    }
+}

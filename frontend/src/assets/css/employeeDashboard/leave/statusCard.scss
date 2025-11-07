@@ -1,0 +1,28 @@
+.leave-status-card {
+    width: calc(100% / 3 - 1.33em);
+    display: flex;
+    background-color: rgba(var(--color-primary), 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 1em;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    padding: 1.5em;
+
+    .icon {
+        width: 25%;
+        color: rgb(var(--color-primary));
+        font-size: 2.5em;
+    }
+
+    .details {
+        width: 75%;
+
+        .key {
+            font-size: 1em;
+        }
+
+        .value {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+    }
+}

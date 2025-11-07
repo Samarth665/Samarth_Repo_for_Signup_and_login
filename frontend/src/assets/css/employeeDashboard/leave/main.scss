@@ -1,0 +1,33 @@
+.row {
+    display: flex;
+    gap: 2em;
+    margin-bottom: 2em;
+}
+
+h2 {
+    font-size: 2em;
+    margin-top: 1.5em;
+    margin-bottom: 0.8em;
+    text-align: center;
+}
+
+.leave-form-card {
+    background-color: rgba(var(--color-primary), 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 1em;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    padding: 2em 3em;
+
+    form.leave-form {
+        display: flex;
+        flex-direction: column;
+
+        >* {
+            margin-bottom: 1em;
+        }
+
+        button {
+            margin-top: 1em;
+        }
+    }
+}
